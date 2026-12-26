@@ -1,24 +1,20 @@
-# Task Manager
+# Task manager
 
-An app that helps you manage your tasks, built with Flutter.
+A to-do list for your phone. Add a task, give it a colour, tick it off, or swipe to delete it with a few seconds to undo. It follows your phone's light or dark mode and keeps the tasks on the phone.
 
-## Features
+The app is [Tasker](https://github.com/ErfanRht/Tasker) by ErfanRht, from 2021, under the Apache 2.0 licence. This is my copy from November 2022. The original has screenshots, an Android download and newer code.
 
-- Add, edit, and delete tasks
-- Set due dates and reminders for tasks
-- Organize tasks by project or category
-- View your tasks in a calendar or list view
+## Run it
 
-## Getting Started
+It was written before Dart had null safety, so it needs Flutter 3.7 or older. On a current Flutter it stops with an error.
 
-To get started with Task Manager, you will need to have Flutter installed on your machine. You can find instructions on how to install Flutter on the [Flutter website](https://flutter.dev/docs/get-started/install).
-
-Once you have Flutter set up, you can clone this repository and run the following command to run the app on your device:
-
+```
+git clone https://github.com/Am1r8/Task-manager-flutter-app
+cd Task-manager-flutter-app
+flutter pub get
 flutter run
+```
 
-## Disclaimer
+It wasn't run in December 2026.
 
-This app is provided as is and is intended for personal use only. Use at your own risk.
-
-Created By AlPHA With ❤️
+Amir Soleimanian
